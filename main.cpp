@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <iomanip>
 using namespace std;
@@ -33,6 +32,6 @@ int main() {
          << " mm higher" << endl;
     cout << "In " << YEAR_10 << " years: " << riseIn10Years 
          << " mm higher" << endl;
-    
+
     return 0;
 }
